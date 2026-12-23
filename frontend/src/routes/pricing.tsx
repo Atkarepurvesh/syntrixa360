@@ -3,13 +3,18 @@ import { CalendarCheck, ShieldCheck } from "lucide-react";
 
 import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
-import { PricingCard } from "@/components/site/PricingCard";
+import { PricingPlans } from "@/components/site/PricingPlans";
 import { CTAButton, IconBadge, PageHero } from "@/components/site/primitives";
-import { pricingPlans } from "@/data/site";
 
 export const Route = createFileRoute("/pricing")({
   head: () => ({
     meta: [
+      { property: "og:title", content: "Pricing | Syntrixa360" },
+      {
+        property: "og:description",
+        content:
+          "Starter, Growth, Standard and Enterprise plans with a 14-day free trial. Pay annually and get 1 month free.",
+      },
       { title: "Pricing | Syntrixa360" },
       {
         name: "description",
@@ -48,18 +53,17 @@ function PricingPage() {
           eyebrow="Pricing"
           title="Simple Plans."
           highlight="Powerful Results."
-          subtitle="Transparent monthly plans for pharma wholesalers, distributors and growing B2B sales teams. Choose the level of CRM, automation and AI that fits your business."
+          subtitle="Start with a 14-day free trial. Transparent monthly plans for pharma wholesalers, distributors and growing B2B sales teams. Choose the level of CRM, automation and AI that fits your business."
         />
 
         <section className="section-y">
           <div className="container-page">
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {pricingPlans.map((plan) => (
-                <PricingCard key={plan.name} plan={plan} />
-              ))}
-            </div>
+            <PricingPlans />
             <p className="reveal mt-6 text-center text-xs text-muted-foreground">
-              Monthly subscription prices are shown in INR. Annual billing options are listed in each plan. GST, where applicable, is extra. Feature availability and usage limits are subject to the active subscription and connected integrations.
+              Monthly subscription prices are shown in INR. Annual plans are
+              billed once a year: 12 months for the price of 11. GST, where
+              applicable, is extra. Feature availability and usage limits are
+              subject to the active subscription and connected integrations.
             </p>
           </div>
         </section>
@@ -79,7 +83,9 @@ function PricingPage() {
                     <IconBadge name={p.icon} tone="brand" size="sm" round />
                     <div>
                       <p className="text-sm font-bold text-navy">{p.title}</p>
-                      <p className="text-xs text-muted-foreground">{p.description}</p>
+                      <p className="text-xs text-muted-foreground">
+                        {p.description}
+                      </p>
                     </div>
                   </div>
                 ))}
@@ -87,10 +93,19 @@ function PricingPage() {
             </div>
 
             <div className="reveal flex flex-col justify-center rounded-2xl border border-border bg-navy p-8 text-center shadow-panel">
-              <IconBadge name="CalendarCheck" tone="brand" size="lg" round className="mx-auto" />
-              <h3 className="mt-4 text-xl font-extrabold text-white">See Syntrixa360 in Action</h3>
+              <IconBadge
+                name="CalendarCheck"
+                tone="brand"
+                size="lg"
+                round
+                className="mx-auto"
+              />
+              <h3 className="mt-4 text-xl font-extrabold text-white">
+                See Syntrixa360 in Action
+              </h3>
               <p className="mt-2 text-sm text-white/70">
-                Book a demo and our team will walk you through pricing and setup for your team.
+                Book a demo and our team will walk you through pricing and setup
+                for your team.
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">
                 <CTAButton to="/book-demo">
