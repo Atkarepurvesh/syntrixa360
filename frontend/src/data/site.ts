@@ -36,19 +36,22 @@ export const problems = [
   },
   {
     title: "Conversations Are Lost",
-    description: "Important customer conversations sit across different apps, inboxes and devices.",
+    description:
+      "Important customer conversations sit across different apps, inboxes and devices.",
     icon: "MessageSquare",
     tone: "warning",
   },
   {
     title: "No Clear Next Step",
-    description: "Sales executives don't know what to do next or which lead to prioritise.",
+    description:
+      "Sales executives don't know what to do next or which lead to prioritise.",
     icon: "UserRound",
     tone: "brand",
   },
   {
     title: "No Visibility for Managers",
-    description: "Managers lack real-time visibility into team activity and pipeline health.",
+    description:
+      "Managers lack real-time visibility into team activity and pipeline health.",
     icon: "BarChart3",
     tone: "teal",
   },
@@ -98,56 +101,67 @@ export const flowSteps = [
   {
     step: "1",
     title: "Lead Capture",
-    description: "Leads come from website, WhatsApp, email, calls and other sources.",
+    description:
+      "Leads come from website, WhatsApp, email, calls and other sources.",
     icon: "Magnet",
     tone: "brand",
   },
   {
     step: "2",
     title: "Organize & Track",
-    description: "Leads are organised, assigned and tracked in one unified system.",
+    description:
+      "Leads are organised, assigned and tracked in one unified system.",
     icon: "Users",
     tone: "success",
   },
   {
     step: "3",
     title: "Conversations",
-    description: "Sales conversations happen across channels and are logged automatically.",
+    description:
+      "Sales conversations happen across channels and are logged automatically.",
     icon: "MessageCircle",
     tone: "warning",
   },
   {
     step: "4",
     title: "AI Understands",
-    description: "AI analyses conversations to understand intent, need, priority and context.",
+    description:
+      "AI analyses conversations to understand intent, need, priority and context.",
     icon: "Brain",
     tone: "violet",
   },
   {
     step: "5",
     title: "Follow-up & Next Action",
-    description: "The system suggests follow-ups and next best actions automatically.",
+    description:
+      "The system suggests follow-ups and next best actions automatically.",
     icon: "ListChecks",
     tone: "teal",
   },
   {
     step: "6",
     title: "Conversion",
-    description: "Take action, close the deal and build long-term customer relationships.",
+    description:
+      "Take action, close the deal and build long-term customer relationships.",
     icon: "TrendingUp",
     tone: "brand",
   },
   {
     step: "7",
     title: "Repeat Business & Referrals",
-    description: "Delight customers, win repeat orders and build long-term relationships.",
+    description:
+      "Delight customers, win repeat orders and build long-term relationships.",
     icon: "Users",
     tone: "rose",
   },
 ] as const;
 
 export const howItWorks = [
-  { number: "01", title: "Capture", description: "A lead enters the system from any channel." },
+  {
+    number: "01",
+    title: "Capture",
+    description: "A lead enters the system from any channel.",
+  },
   {
     number: "02",
     title: "Understand",
@@ -163,67 +177,81 @@ export const howItWorks = [
     title: "Follow Up",
     description: "Required follow-ups are identified or suggested.",
   },
-  { number: "05", title: "Act", description: "The sales executive receives a clear next action." },
+  {
+    number: "05",
+    title: "Act",
+    description: "The sales executive receives a clear next action.",
+  },
 ] as const;
 
 export const features = [
   {
     title: "Lead Management",
-    description: "Capture leads from all channels and organise them in one centralised system.",
+    description:
+      "Capture leads from all channels and organise them in one centralised system.",
     icon: "UserRound",
     tone: "brand",
   },
   {
     title: "Customer 360° View",
-    description: "A complete view of every customer, interaction, history and opportunity.",
+    description:
+      "A complete view of every customer, interaction, history and opportunity.",
     icon: "Users",
     tone: "success",
   },
   {
     title: "Conversation Intelligence",
-    description: "Understand conversations and extract important insights automatically.",
+    description:
+      "Understand conversations and extract important insights automatically.",
     icon: "MessageSquare",
     tone: "violet",
   },
   {
     title: "AI Follow-ups",
-    description: "AI identifies follow-up opportunities and suggests when to reach out.",
+    description:
+      "AI identifies follow-up opportunities and suggests when to reach out.",
     icon: "Zap",
     tone: "warning",
   },
   {
     title: "Next Best Action",
-    description: "Recommends the right next action for every lead and opportunity.",
+    description:
+      "Recommends the right next action for every lead and opportunity.",
     icon: "CircleCheck",
     tone: "brand",
   },
   {
     title: "Sales Pipeline",
-    description: "Track every opportunity across stages and move deals forward efficiently.",
-    icon: "Filter",
+    description:
+      "Track every opportunity across stages and move deals forward efficiently.",
+    icon: "Funnel",
     tone: "rose",
   },
   {
     title: "Sales Executive Workspace",
-    description: "A focused daily workspace with priorities, tasks, follow-ups and opportunities.",
+    description:
+      "A focused daily workspace with priorities, tasks, follow-ups and opportunities.",
     icon: "Briefcase",
     tone: "teal",
   },
   {
     title: "Manager Dashboard",
-    description: "Real-time visibility into team activity, performance and pipeline health.",
+    description:
+      "Real-time visibility into team activity, performance and pipeline health.",
     icon: "BarChart3",
     tone: "warning",
   },
   {
     title: "Sales Analytics",
-    description: "Reports and insights designed to measure performance and improve execution.",
+    description:
+      "Reports and insights designed to measure performance and improve execution.",
     icon: "PieChart",
     tone: "brand",
   },
   {
     title: "Sales Forecasting",
-    description: "Forecast future sales with pipeline insights and historical data trends.",
+    description:
+      "Forecast future sales with pipeline insights and historical data trends.",
     icon: "TrendingUp",
     tone: "violet",
   },
@@ -232,31 +260,36 @@ export const features = [
 export const salesExecBenefits = [
   {
     title: "Today's Priorities",
-    description: "See your top tasks, follow-ups and high-priority leads for the day.",
+    description:
+      "See your top tasks, follow-ups and high-priority leads for the day.",
     icon: "ListChecks",
     tone: "brand",
   },
   {
     title: "Smart Follow-ups",
-    description: "Never miss a follow-up. Get reminders and AI-suggested actions.",
+    description:
+      "Never miss a follow-up. Get reminders and AI-suggested actions.",
     icon: "Clock",
     tone: "success",
   },
   {
     title: "Customer History",
-    description: "View complete conversation history, interactions and opportunities.",
+    description:
+      "View complete conversation history, interactions and opportunities.",
     icon: "Users",
     tone: "violet",
   },
   {
     title: "Next Best Action",
-    description: "AI recommends the right next step for every lead and opportunity.",
+    description:
+      "AI recommends the right next step for every lead and opportunity.",
     icon: "Zap",
     tone: "warning",
   },
   {
     title: "Open Opportunities",
-    description: "Track all your opportunities and move deals forward efficiently.",
+    description:
+      "Track all your opportunities and move deals forward efficiently.",
     icon: "Target",
     tone: "teal",
   },
@@ -265,7 +298,8 @@ export const salesExecBenefits = [
 export const managerBenefits = [
   {
     title: "Real-time Sales Visibility",
-    description: "See what's happening across your team and pipeline in real time.",
+    description:
+      "See what's happening across your team and pipeline in real time.",
     icon: "BarChart3",
     tone: "violet",
   },
@@ -277,19 +311,22 @@ export const managerBenefits = [
   },
   {
     title: "Monitor Pipeline Health",
-    description: "Know how many opportunities are in each stage and what to focus on.",
-    icon: "Filter",
+    description:
+      "Know how many opportunities are in each stage and what to focus on.",
+    icon: "Funnel",
     tone: "warning",
   },
   {
     title: "Forecast & Plan Better",
-    description: "Use pipeline data and trends to forecast sales and plan resources.",
+    description:
+      "Use pipeline data and trends to forecast sales and plan resources.",
     icon: "TrendingUp",
     tone: "rose",
   },
   {
     title: "Take Action Faster",
-    description: "Identify bottlenecks, at-risk deals and growth opportunities quickly.",
+    description:
+      "Identify bottlenecks, at-risk deals and growth opportunities quickly.",
     icon: "Target",
     tone: "brand",
   },
@@ -304,7 +341,8 @@ export const managerCapabilities = [
   },
   {
     title: "Team Accountability",
-    description: "Know who is doing what and how every team member is performing.",
+    description:
+      "Know who is doing what and how every team member is performing.",
     icon: "Users",
     tone: "success",
   },
@@ -316,7 +354,8 @@ export const managerCapabilities = [
   },
   {
     title: "Smart Forecasting",
-    description: "Forecast future sales with pipeline data and historical trends.",
+    description:
+      "Forecast future sales with pipeline data and historical trends.",
     icon: "CalendarDays",
     tone: "warning",
   },
@@ -399,7 +438,8 @@ export const comparison = {
 export const businessImpact = [
   {
     title: "Fewer Missed Opportunities",
-    description: "Designed to surface every pending follow-up before it goes cold.",
+    description:
+      "Designed to surface every pending follow-up before it goes cold.",
     icon: "Target",
     tone: "brand",
   },
@@ -417,7 +457,8 @@ export const businessImpact = [
   },
   {
     title: "Better Customer Visibility",
-    description: "Complete customer context available before every conversation.",
+    description:
+      "Complete customer context available before every conversation.",
     icon: "Users",
     tone: "violet",
   },
@@ -448,7 +489,8 @@ export const whoItIsFor = [
 export const trustItems = [
   {
     title: "Role-Based Access",
-    description: "Give owners, managers and executives the access level they need.",
+    description:
+      "Give owners, managers and executives the access level they need.",
     icon: "ShieldCheck",
   },
   {
@@ -458,7 +500,8 @@ export const trustItems = [
   },
   {
     title: "Data Protection",
-    description: "Encrypted transport and access controls around your sales data.",
+    description:
+      "Encrypted transport and access controls around your sales data.",
     icon: "Lock",
   },
   {
@@ -474,6 +517,16 @@ export const trustItems = [
 ] as const;
 
 export const faqs = [
+  {
+    question: "Do you offer a free trial?",
+    answer:
+      "Yes. We offer a 14-day free trial. Request it from our team and we will help you set up your workspace.",
+  },
+  {
+    question: "Can Syntrixa360 increase our sales 5x to 10x?",
+    answer:
+      "It can help you grow by making sure enquiries, follow-ups and repeat orders are not missed, using your conversation and customer history. 5x–10x is a potential, not a guarantee; results differ from business to business.",
+  },
   {
     question: "What is Syntrixa360?",
     answer:
@@ -535,64 +588,80 @@ export const trustedCompanies = [
   "Oceanic Exports",
 ] as const;
 
+/** Annual billing: pay for 11 months, get 12. */
+export const ANNUAL_PAID_MONTHS = 11;
+
 export const pricingPlans = [
   {
-    name: "Starter Growth",
-    price: "₹4,999 / month",
-    description: "Essential CRM for small pharma wholesalers and growing B2B sales teams.",
+    name: "Starter",
+    monthly: 4999,
+    description: "For small wholesalers and sales teams getting organised.",
+    includes: "What you get",
     features: [
       "Up to 3 users",
       "Up to 1,000 active leads and 1,000 customers",
       "Lead and customer management",
       "Sales pipeline and activity timeline",
       "Follow-up tasks and reminders",
-      "Quotation management and payment tracking",
+      "Quotation management",
       "Basic sales dashboard and CSV/Excel import",
       "500 AI credits/month: lead summaries and follow-up suggestions",
-      "Annual billing: ₹49,990/year",
     ],
     highlighted: false,
   },
   {
-    name: "Business Pro",
-    price: "₹7,999 / month",
-    description: "For growing distributor teams that need automation, team visibility and connected workflows.",
+    name: "Growth",
+    monthly: 7999,
+    description:
+      "For growing distributor teams that need automation and team visibility.",
+    includes: "Everything in Starter, plus",
     features: [
       "Up to 8 users",
       "Up to 5,000 active leads and 5,000 customers",
-      "Everything in Starter Growth",
       "Advanced sales pipeline and follow-up automation rules",
-      "AI reply suggestions and customer 360° history",
+      "AI reply suggestions and customer 360\u00b0 history",
       "Quotation-to-order workflow",
-      "Invoice and payment management",
       "Team performance analytics",
       "Gmail integration, subject to connection and permissions",
       "1,500 AI credits/month and up to 15 automation rules",
-      "Annual billing: ₹79,990/year",
     ],
     highlighted: true,
   },
   {
-    name: "Enterprise Intelligence",
-    price: "₹11,999 / month",
-    description: "Advanced sales intelligence and controls for established distributors and multi-team operations.",
+    name: "Standard",
+    monthly: 11999,
+    description:
+      "Advanced sales intelligence and controls for established, multi-team operations.",
+    includes: "Everything in Growth, plus",
     features: [
       "Up to 15 users",
       "Up to 15,000 active leads and 15,000 customers",
-      "Everything in Business Pro",
       "Advanced AI Sales Copilot and lead scoring",
       "Deal risk alerts and smart follow-up timing",
       "Repeat-order signals and sales forecasting",
       "Advanced reports and data export",
       "Approval workflows, role-based permissions and audit history",
-      "Order, invoice and payment insights",
       "4,000 AI credits/month and up to 40 automation rules",
       "Priority support",
-      "Annual billing: ₹1,19,990/year",
     ],
     highlighted: false,
   },
 ] as const;
+
+export const enterprisePlan = {
+  name: "Enterprise",
+  tagline: "Made for big businesses",
+  description:
+    "For large companies with big sales teams, multiple branches and their own processes. We shape the plan around your business.",
+  features: [
+    "Users, leads and customers sized to your business",
+    "Everything in Standard",
+    "Multi-team and multi-branch setup",
+    "Guided onboarding and data migration support",
+    "Integrations planned around your existing tools",
+    "Priority support",
+  ],
+} as const;
 
 export const helpCategories = [
   "Getting Started",
@@ -607,14 +676,46 @@ export const helpCategories = [
 ] as const;
 
 export const helpArticles = [
-  { title: "Creating your first lead", category: "Lead Management", minutes: 3 },
-  { title: "Inviting team members and setting roles", category: "User Management", minutes: 4 },
-  { title: "Setting up your company profile", category: "Account Setup", minutes: 3 },
-  { title: "Logging a customer conversation", category: "Conversations", minutes: 2 },
-  { title: "Understanding follow-up priorities", category: "Follow-ups", minutes: 5 },
-  { title: "Reading the sales pipeline funnel", category: "Sales Dashboard", minutes: 4 },
-  { title: "Importing leads from a spreadsheet", category: "Lead Management", minutes: 6 },
-  { title: "Using Customer 360° view", category: "Customer Management", minutes: 4 },
+  {
+    title: "Creating your first lead",
+    category: "Lead Management",
+    minutes: 3,
+  },
+  {
+    title: "Inviting team members and setting roles",
+    category: "User Management",
+    minutes: 4,
+  },
+  {
+    title: "Setting up your company profile",
+    category: "Account Setup",
+    minutes: 3,
+  },
+  {
+    title: "Logging a customer conversation",
+    category: "Conversations",
+    minutes: 2,
+  },
+  {
+    title: "Understanding follow-up priorities",
+    category: "Follow-ups",
+    minutes: 5,
+  },
+  {
+    title: "Reading the sales pipeline funnel",
+    category: "Sales Dashboard",
+    minutes: 4,
+  },
+  {
+    title: "Importing leads from a spreadsheet",
+    category: "Lead Management",
+    minutes: 6,
+  },
+  {
+    title: "Using Customer 360° view",
+    category: "Customer Management",
+    minutes: 4,
+  },
   { title: "Exporting analytics reports", category: "Analytics", minutes: 3 },
 ] as const;
 
@@ -696,7 +797,8 @@ export const videoTutorials = [
 export const troubleshooting = [
   {
     title: "Login Issue",
-    description: "Can't sign in, password reset not received, session expiring.",
+    description:
+      "Can't sign in, password reset not received, session expiring.",
     icon: "KeyRound",
     tone: "brand",
   },
@@ -735,7 +837,8 @@ export const troubleshooting = [
 export const audiences = [
   {
     title: "B2B Businesses",
-    description: "Businesses that sell products or services to other businesses.",
+    description:
+      "Businesses that sell products or services to other businesses.",
     icon: "Building2",
     tone: "brand",
     points: [
@@ -784,7 +887,8 @@ export const audiences = [
   },
   {
     title: "Manufacturing Companies",
-    description: "Manufacturers selling to dealers, distributors or end customers.",
+    description:
+      "Manufacturers selling to dealers, distributors or end customers.",
     icon: "Factory",
     tone: "teal",
     points: [
@@ -872,10 +976,34 @@ export const leadSources = [
 ] as const;
 
 export const teamPerformance = [
-  { name: "Rahul Sharma", leads: 642, followups: 128, conversions: 14, rate: "22.6%" },
-  { name: "Neha Verma", leads: 512, followups: 98, conversions: 12, rate: "24.0%" },
-  { name: "Amit Kumar", leads: 478, followups: 86, conversions: 10, rate: "23.3%" },
-  { name: "Pooja Singh", leads: 421, followups: 74, conversions: 8, rate: "20.5%" },
+  {
+    name: "Rahul Sharma",
+    leads: 642,
+    followups: 128,
+    conversions: 14,
+    rate: "22.6%",
+  },
+  {
+    name: "Neha Verma",
+    leads: 512,
+    followups: 98,
+    conversions: 12,
+    rate: "24.0%",
+  },
+  {
+    name: "Amit Kumar",
+    leads: 478,
+    followups: 86,
+    conversions: 10,
+    rate: "23.3%",
+  },
+  {
+    name: "Pooja Singh",
+    leads: 421,
+    followups: 74,
+    conversions: 8,
+    rate: "20.5%",
+  },
 ] as const;
 
 export const execFollowups = [
@@ -900,7 +1028,11 @@ export const execFollowups = [
 ] as const;
 
 export const nextBestActions = [
-  { title: "Call Acme Industries", note: "Customer requested revised quotation.", action: "Call" },
+  {
+    title: "Call Acme Industries",
+    note: "Customer requested revised quotation.",
+    action: "Call",
+  },
   {
     title: "Send Catalog to Global Traders",
     note: "They showed interest in new products.",
@@ -926,22 +1058,122 @@ export const productTabs = [
   },
   {
     label: "Lead Management",
-    description: "Capture, assign and track every lead from first contact to conversion.",
+    description:
+      "Capture, assign and track every lead from first contact to conversion.",
   },
   {
     label: "Customer 360°",
-    description: "A single view of every customer's history, conversations and open opportunities.",
+    description:
+      "A single view of every customer's history, conversations and open opportunities.",
   },
   {
     label: "Conversations",
-    description: "Sales conversations logged automatically across calls, chats and emails.",
+    description:
+      "Sales conversations logged automatically across calls, chats and emails.",
   },
   {
     label: "Follow-ups",
-    description: "Never miss a follow-up — reminders, priorities and suggested timing.",
+    description:
+      "Never miss a follow-up — reminders, priorities and suggested timing.",
   },
   {
     label: "Analytics",
-    description: "Reports and insights that turn sales activity into planning decisions.",
+    description:
+      "Reports and insights that turn sales activity into planning decisions.",
   },
+] as const;
+
+export const TRIAL = {
+  days: 14,
+  label: "14-Day Free Trial",
+  cta: "Start 14-Day Free Trial",
+} as const;
+
+export const growth = {
+  headline: "5x–10x",
+  disclaimer:
+    "5x–10x is a growth potential, not a guarantee. Actual results depend on your lead volume, product, team and how consistently follow-ups are acted on.",
+} as const;
+
+export const historySources = [
+  {
+    title: "Conversation History",
+    description:
+      "What the customer asked, what you replied and what is still pending.",
+    icon: "MessagesSquare",
+    points: [
+      "Enquiries and product requirements",
+      "Price discussions and objections",
+      "Promised callbacks and open questions",
+    ],
+  },
+  {
+    title: "Customer History",
+    description:
+      "Who the customer is and how they have bought from you over time.",
+    icon: "History",
+    points: [
+      "Past orders and quotations",
+      "Order cycle and preferred products",
+      "Lead stage and previous follow-ups",
+    ],
+  },
+] as const;
+
+export const historyOutcomes = [
+  {
+    title: "Follow-up Suggestions",
+    description:
+      "Who to contact, when and why, based on what was last discussed.",
+    icon: "BellRing",
+  },
+  {
+    title: "Repeat Order Suggestions",
+    description: "Spot customers whose usual re-order time is coming up.",
+    icon: "Repeat",
+  },
+  {
+    title: "Next Best Action",
+    description: "One clear next step on every enquiry and lead.",
+    icon: "Zap",
+  },
+  {
+    title: "Lead Stage Tracking",
+    description: "Know which stage each lead is in and what moves it forward.",
+    icon: "Funnel",
+  },
+] as const;
+
+export const growthLevers = [
+  {
+    title: "No enquiry gets lost",
+    description: "Every enquiry sits in one place with its full conversation.",
+    icon: "Inbox",
+  },
+  {
+    title: "Follow-ups happen on time",
+    description: "Pending replies surface before the customer goes cold.",
+    icon: "Clock",
+  },
+  {
+    title: "Existing customers buy again",
+    description: "Order history highlights who is due for a repeat order.",
+    icon: "Repeat",
+  },
+  {
+    title: "Team works on the right leads",
+    description: "Stage and history show where effort is likely to pay off.",
+    icon: "Target",
+  },
+] as const;
+
+export const aiFeatures = [
+  { title: "AI Next Best Action", description: "The most useful next step for every lead, with the reason behind it.", icon: "Zap", tone: "brand" },
+  { title: "AI Follow-up Suggestions", description: "Flags pending replies and overdue follow-ups before the lead goes cold.", icon: "BellRing", tone: "success" },
+  { title: "AI Lead Scoring & Priority", description: "Ranks leads so your team starts with the ones that need attention.", icon: "Target", tone: "warning" },
+  { title: "AI Conversation Summary", description: "A short summary of a lead's history before you call.", icon: "FileText", tone: "violet" },
+  { title: "AI Reply Drafts", description: "Drafts a reply for you to review and edit. Nothing is sent automatically.", icon: "PenLine", tone: "teal" },
+  { title: "Repeat Order Signals", description: "Highlights customers whose usual re-order time is near.", icon: "Repeat", tone: "rose" },
+  { title: "Product Matching", description: "Matches what a customer asked for with products in your catalogue.", icon: "PackageSearch", tone: "brand" },
+  { title: "Sales Forecasting", description: "An outlook on expected sales from your pipeline.", icon: "TrendingUp", tone: "success" },
 ] as const;

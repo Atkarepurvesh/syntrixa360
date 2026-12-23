@@ -1,7 +1,12 @@
+import { AiFeatures } from "@/components/site/AiFeatures";
 import { createFileRoute } from "@tanstack/react-router";
 
 import { PageShell, pageHead } from "@/components/site/PageShell";
-import { InfoCard, PageHero, SectionHeader } from "@/components/site/primitives";
+import {
+  InfoCard,
+  PageHero,
+  SectionHeader,
+} from "@/components/site/primitives";
 import { DashboardMock } from "@/components/site/DashboardMock";
 import { features } from "@/data/site";
 
@@ -22,6 +27,7 @@ function FeaturesPage() {
         highlight="In One Platform."
         subtitle="From the first enquiry to repeat orders — capture, understand, prioritise, follow up and convert with Syntrixa360."
       />
+      <AiFeatures />
       <section className="section-y">
         <div className="container-page">
           <SectionHeader

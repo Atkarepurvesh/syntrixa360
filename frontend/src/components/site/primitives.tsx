@@ -3,9 +3,15 @@ import type { ReactNode } from "react";
 import { ArrowRight, Check } from "lucide-react";
 
 import { cn } from "@/lib/utils";
-import { Icon, toneClasses, type ToneName } from "./Icon";
+import { Icon, toneCard, toneClasses, toneSolid, type ToneName } from "./Icon";
 
-export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
+export function Eyebrow({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
   return (
     <span
       className={cn(
@@ -44,7 +50,9 @@ export function SectionHeader({
         {title}
       </h2>
       {subtitle ? (
-        <p className="mt-4 text-base text-muted-foreground sm:text-lg">{subtitle}</p>
+        <p className="mt-4 text-base text-muted-foreground sm:text-lg">
+          {subtitle}
+        </p>
       ) : null}
     </div>
   );
@@ -64,7 +72,8 @@ export function CTAButton({
   withArrow?: boolean;
 }) {
   const styles: Record<string, string> = {
-    primary: "bg-brand text-brand-foreground hover:bg-navy shadow-card",
+    primary:
+      "bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 text-white shadow-lg shadow-indigo-500/30 hover:brightness-110",
     outline:
       "border border-brand/30 bg-background text-brand hover:border-brand hover:bg-brand-soft",
     navy: "bg-navy text-navy-foreground hover:bg-navy-soft",
@@ -106,7 +115,8 @@ export function IconBadge({
         "inline-flex shrink-0 items-center justify-center",
         round ? "rounded-full" : "rounded-xl",
         sizes[size],
-        toneClasses[tone],
+        "bg-gradient-to-br text-white shadow-lg",
+        toneSolid[tone],
         className,
       )}
     >
@@ -135,17 +145,22 @@ export function InfoCard({
   return (
     <article
       className={cn(
-        "group reveal flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brand/30 hover:shadow-lift",
+        "group reveal flex h-full flex-col rounded-2xl border bg-gradient-to-b to-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift",
+        toneCard[tone],
         className,
       )}
     >
       {icon ? <IconBadge name={icon} tone={tone} /> : null}
       <h3 className="mt-5 text-lg font-bold text-navy">
-        {numbered ? <span className="text-muted-foreground">{numbered}. </span> : null}
+        {numbered ? (
+          <span className="text-muted-foreground">{numbered}. </span>
+        ) : null}
         {title}
       </h3>
       {description ? (
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{description}</p>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          {description}
+        </p>
       ) : null}
       {children}
     </article>
@@ -162,7 +177,10 @@ export function BulletList({
   return (
     <ul className="mt-4 space-y-2">
       {items.map((item) => (
-        <li key={item} className="flex items-start gap-2.5 text-sm text-foreground">
+        <li
+          key={item}
+          className="flex items-start gap-2.5 text-sm text-foreground"
+        >
           <span
             className={cn(
               "mt-0.5 inline-flex size-4.5 items-center justify-center rounded-full",
@@ -192,14 +210,17 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="border-b border-border bg-gradient-to-b from-surface to-background">
+    <section className="bg-mesh border-b border-border">
       <div className="container-page py-14 lg:py-20">
         <div className="reveal max-w-3xl">
           <Eyebrow>{eyebrow}</Eyebrow>
           <h1 className="mt-5 text-4xl font-extrabold text-navy sm:text-5xl lg:text-[3.4rem] lg:leading-[1.05]">
-            {title} {highlight ? <span className="text-brand">{highlight}</span> : null}
+            {title}{" "}
+            {highlight ? <span className="text-brand">{highlight}</span> : null}
           </h1>
-          <p className="mt-5 text-base text-muted-foreground sm:text-lg">{subtitle}</p>
+          <p className="mt-5 text-base text-muted-foreground sm:text-lg">
+            {subtitle}
+          </p>
         </div>
         {children}
       </div>

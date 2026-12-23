@@ -3,7 +3,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 
 import { Logo } from "@/components/site/Logo";
-import { navLinks } from "@/data/site";
+import { navLinks, TRIAL } from "@/data/site";
 
 function Wordmark() {
   return (
@@ -40,6 +40,12 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border/80 bg-background/90 backdrop-blur-md">
+      <Link
+        to="/book-demo"
+        className="block bg-navy px-4 py-2 text-center text-xs font-bold text-white hover:bg-navy-soft"
+      >
+        {TRIAL.label} available — {TRIAL.cta} →
+      </Link>
       <div className="container-page flex h-16 items-center justify-between gap-4 lg:h-[74px]">
         <Wordmark />
 
@@ -58,9 +64,15 @@ export function Navbar() {
         <div className="hidden items-center gap-2 lg:flex">
           <Link
             to="/book-demo"
-            className="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold whitespace-nowrap xl:px-5 text-brand-foreground transition-colors hover:bg-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+            className="rounded-xl px-3 py-2.5 text-sm font-bold whitespace-nowrap text-navy hover:text-brand"
           >
             Book a Demo
+          </Link>
+          <Link
+            to="/book-demo"
+            className="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold whitespace-nowrap xl:px-5 text-brand-foreground transition-colors hover:bg-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+          >
+            Free Trial
           </Link>
         </div>
 
@@ -79,7 +91,7 @@ export function Navbar() {
       {open ? (
         <div
           id="mobile-menu"
-          className="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-border bg-background lg:hidden"
+          className="max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain border-t border-border bg-background lg:hidden"
         >
           <div className="container-page space-y-1 py-4">
             {navLinks.map((item) => (
@@ -97,7 +109,7 @@ export function Navbar() {
               onClick={() => setOpen(false)}
               className="mt-2 block rounded-xl bg-brand px-4 py-3.5 text-center text-sm font-bold text-brand-foreground"
             >
-              Book a Demo
+              {TRIAL.cta}
             </Link>
           </div>
         </div>

@@ -1,0 +1,38 @@
+# Syntrixa360
+
+> Syntrixa360 is an AI-powered Sales Operating System for B2B businesses in wholesale and distribution, export and international trade, manufacturing and trading. It keeps enquiries, customer history, follow-ups and next actions in one place.
+
+It is built for sales, not for accounting or inventory management. A 14-day free trial is available on request.
+
+## Features
+- Lead and enquiry management with a sales pipeline
+- Customer 360 view of history, interactions and opportunities
+- Follow-up suggestions and next best action for each lead
+- Lead scoring and priority
+- Repeat order signals based on order history
+- Product matching between enquiries and the catalogue
+- Quotations, tasks, team dashboards, analytics and sales forecasting
+- AI conversation summaries and reply drafts that a person reviews before sending
+
+## Pricing (INR, GST extra where applicable)
+Annual plans cost 11 months and give 12 months.
+- Starter: 4,999 per month or 54,989 per year, up to 3 users
+- Growth: 7,999 per month or 87,989 per year, up to 8 users
+- Standard: 11,999 per month or 1,31,989 per year, up to 15 users
+- Enterprise: for big businesses, price on request
+
+## Pages
+- [Home](https://syntrixa360.com/): overview
+- [Features](https://syntrixa360.com/features): product features and AI features
+- [Solutions](https://syntrixa360.com/solutions): how it works
+- [Integrations](https://syntrixa360.com/integrations): connected and planned sources
+- [Industries](https://syntrixa360.com/industries): who it is for
+- [Sales executives](https://syntrixa360.com/sales-executives): daily workspace
+- [Managers and owners](https://syntrixa360.com/managers-owners): team visibility
+- [Pricing](https://syntrixa360.com/pricing): plans
+- [Book a demo](https://syntrixa360.com/book-demo): demo and free trial request
+
+## Contact
+- hello@syntrixa360.com
+- support@syntrixa360.com
+- +91-9202247126

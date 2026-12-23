@@ -34,14 +34,26 @@ export function Logo({
           compact ? "size-6" : "size-9 sm:size-10 lg:size-11",
         )}
       />
-      <span
-        className={cn(
-          "font-extrabold tracking-tight whitespace-nowrap",
-          compact ? "text-xs" : "text-base sm:text-lg lg:text-xl",
-          inverted ? "text-white" : "text-navy",
+      <span className="flex flex-col leading-tight">
+        <span
+          className={cn(
+            "font-extrabold tracking-tight whitespace-nowrap",
+            compact ? "text-xs" : "text-base sm:text-lg lg:text-xl",
+            inverted ? "text-white" : "text-navy",
+          )}
+        >
+          SYNTRIXA<span className="text-brand">360</span>
+        </span>
+        {compact ? null : (
+          <span
+            className={cn(
+              "text-[9px] font-semibold whitespace-nowrap sm:text-[10px]",
+              inverted ? "text-white/70" : "text-muted-foreground",
+            )}
+          >
+            AI-Powered Sales Operating System
+          </span>
         )}
-      >
-        SYNTRIXA<span className="text-brand">360</span>
       </span>
     </span>
   );

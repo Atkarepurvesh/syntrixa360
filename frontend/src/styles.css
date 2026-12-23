@@ -215,3 +215,43 @@
     transform: none;
   }
 }
+
+@utility premium-dark {
+  background:
+    radial-gradient(60rem 30rem at 15% 0%, oklch(0.51 0.22 264 / 0.45), transparent 60%),
+    radial-gradient(45rem 28rem at 90% 20%, oklch(0.57 0.2 296 / 0.35), transparent 60%),
+    var(--navy);
+}
+
+@utility text-gradient {
+  background: linear-gradient(100deg, var(--brand), var(--violet));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: none;
+  }
+}
+
+@utility bg-mesh {
+  background:
+    radial-gradient(40rem 24rem at 0% 0%, oklch(0.82 0.11 255 / 0.45), transparent 65%),
+    radial-gradient(36rem 22rem at 100% 10%, oklch(0.83 0.12 310 / 0.4), transparent 65%),
+    radial-gradient(34rem 22rem at 60% 100%, oklch(0.88 0.1 190 / 0.4), transparent 65%),
+    oklch(0.985 0.008 260);
+}
+
+section.bg-surface {
+  background:
+    radial-gradient(42rem 28rem at 100% 0%, oklch(0.84 0.1 300 / 0.32), transparent 65%),
+    radial-gradient(42rem 28rem at 0% 100%, oklch(0.86 0.1 225 / 0.34), transparent 65%),
+    var(--surface);
+}
+
+main > section.section-y:not(.bg-surface):not(.premium-dark) {
+  background-image: radial-gradient(oklch(0.55 0.15 265 / 0.13) 1px, transparent 1px);
+  background-size: 22px 22px;
+}

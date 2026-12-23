@@ -30,7 +30,7 @@ export function CTASection({
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             <CTAButton to="/book-demo" className="w-full sm:w-auto">
               <Calendar className="size-4" aria-hidden="true" />
-              Book a Demo
+              Start 14-Day Free Trial
             </CTAButton>
           </div>
         </div>
